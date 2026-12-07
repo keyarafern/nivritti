@@ -20,6 +20,15 @@ window.DECK = {
   /* ---------- WHY PENSIONS (context numbers) ---------- */
   why: [
     {
+      kicker: "So India chases the one job that comes with a pension",
+      parts: [
+        { n: "0.3%", cap: "of applications for central government jobs led to a hire (7.2 lakh of 22 crore, 2014–22)", accent: true },
+        { sep: "·" },
+        { n: "~4%", cap: "of all work in India is a government job" }
+      ],
+      source: "Government reply in Parliament (Deccan Herald) · Business Today, citing economist Santosh Mehrotra (2024)"
+    },
+    {
       kicker: "India is ageing",
       parts: [
         { n: "8.6%", cap: "of Indians were 60+ in 2011" },
@@ -29,15 +38,6 @@ window.DECK = {
         { n: "14.9%", cap: "projected by 2036", accent: true }
       ],
       source: "Census 2011 · India Ageing Report 2023 (UNFPA, IIPS) · Youth in India 2022 (MoSPI)"
-    },
-    {
-      kicker: "So India chases the one job that comes with a pension",
-      parts: [
-        { n: "0.3%", cap: "of applications for central government jobs led to a hire (7.2 lakh of 22 crore, 2014–22)", accent: true },
-        { sep: "·" },
-        { n: "~4%", cap: "of all work in India is a government job" }
-      ],
-      source: "Government reply in Parliament (Deccan Herald) · Business Today, citing economist Santosh Mehrotra (2024)"
     },
 
   ],
