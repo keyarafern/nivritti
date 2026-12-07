@@ -5,7 +5,6 @@ Scroll-driven presentation for the Nivritti service design project (8 minutes, 3
 ## What's in this repo
 | Path | What it is |
 |---|---|
-- `system-map.mp4`: the system map clip shown before the film (must sit next to `index.html`)
 | `index.html` | The page |
 | `css/style.css` | All styles |
 | `js/data.js` | **All content**: text, numbers, quotes, issues, zoom positions |
@@ -16,6 +15,7 @@ Scroll-driven presentation for the Nivritti service design project (8 minutes, 3
 | `assets/screens/` | Website screenshots (kept for reference) |
 | `data/service-design-board.csv` | FigJam sticky export: source of every quote and P-tag |
 | `nivritti-film.mp4` | The prototype film |
+| `system-map.mp4` | The system map clip shown before the film |
 | `standalone/index.html` | Backup: the whole deck in one file (uses the film in the folder above) |
 
 ## Present
