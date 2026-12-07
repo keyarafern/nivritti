@@ -189,7 +189,7 @@ window.DECK = {
     { bucket: "access", at: [11611, 4988], stage: "Knowing what to expect",
       sticky: "Lack of resources and digital literacy",
       title: "It assumes digital skills", why: "No assisted route for retirees who aren't online.",
-      fix: "A help desk or kiosk for anyone not online." },
+      fix: "A help desk or customer support for anyone not online." },
     { bucket: "comm", at: [11543, 5063], stage: "Knowing what to expect",
       sticky: "Information gap",
       title: "Nobody tells you what's coming", why: "You find out what to do, and when, on your own.",
