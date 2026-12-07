@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nivritti · Har Kadam, Aapke Saang</title>
+  <meta name="description" content="Nivritti: a service design presentation on the retirement pension journey.">
+  <link rel="icon" href="assets/logo/nivritti-mark.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="deck" aria-live="polite">
+
+    <!-- Opening: what is a pension + context numbers -->
+    <section class="layer" id="layer-card">
+      <div class="card-wrap">
+        <p class="kicker big" id="c-kicker"></p>
+        <div class="card-body" id="c-body"></div>
+        <p class="card-source" id="c-source"></p>
+      </div>
+    </section>
+
+    <!-- The board and everything that pops up over it -->
+    <section class="layer" id="layer-board">
+      <canvas id="board-canvas"></canvas>
+      <div class="board-label" id="board-label"></div>
+      <div class="stage-chip" id="stage-chip"></div>
+      <div class="bp-title" id="bp-title"><h1></h1><p></p></div>
+
+      <!-- journey phase boxes that lift off the map -->
+      <div class="gather" id="gather"></div>
+
+      <!-- generic pop-up -->
+      <div class="pop" id="pop"></div>
+
+      <!-- website audit pop-up -->
+      <div class="pop audit-pop" id="audit-pop">
+        <header class="audit-head"><p class="kicker" id="a-stage"></p><h2 id="a-name"></h2></header>
+        <div class="audit-stage" id="audit-stage"></div>
+      </div>
+
+      <!-- system map clip -->
+      <div class="sysmap" id="sysmap"><video id="sysmap-vid" muted playsinline preload="auto"></video></div>
+      <!-- prototype film -->
+      <div class="video-wrap" id="video-wrap">
+        <video id="film" playsinline preload="metadata"></video>
+        <button class="sound" id="sound" type="button">Tap for sound</button>
+      </div>
+
+      <!-- closing -->
+      <div class="closing" id="closing"><img id="cl-logo" alt="Nivritti — Har Kadam, Aapke Saang"></div>
+
+      <!-- buckets -->
+      <div class="buckets" id="buckets">
+        <div class="summary-head" id="summary-head"><p class="kicker"></p><h2></h2></div>
+        <div class="bucket-row" id="bucket-row"></div>
+      </div>
+      <div class="flyer-layer" id="flyers"></div>
+    </section>
+
+  </main>
+
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  <div class="counter" id="counter" aria-hidden="true"></div>
+  <div class="hint" id="hint">Scroll to begin <span>↓</span></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
